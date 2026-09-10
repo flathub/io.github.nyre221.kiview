@@ -48,8 +48,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://www.rarlab.com/rar/unrarsrc-7.2.3.tar.gz",
-                    "sha256": "3995af0aa32b1505a566da053725551a1f0698dc42b2fdf7ba7d65db0d004e33",
+                    "url": "https://www.rarlab.com/rar/unrarsrc-7.3.1.tar.gz",
+                    "sha256": "634900842a3737d9cc15bbcc71d4c74cc713437e0bca296a573424fe5f2660ab",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 13306,
